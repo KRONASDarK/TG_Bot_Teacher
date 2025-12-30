@@ -15,7 +15,7 @@ DB_PARAMS = {
 print('Start telegram bot...')
 
 state_storage = StateMemoryStorage()
-token_bot = '8410672410:AAH43fgUCimjA6L9UDBSbNXZ6SMAx-QCWrA'
+token_bot = '...'
 bot = TeleBot(token_bot, state_storage=state_storage)
 
 known_users = []
